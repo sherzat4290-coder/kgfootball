@@ -10,10 +10,10 @@
     "leg": null,
     "date": "2026-11-28",
     "start_time": "2026-11-28T15:00:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
+    "status": "final",
+    "status_detail": null,
+    "period": 2,
+    "clock": null,
     "home_team": {
       "team_id": "soccer-manchester-united",
       "name": "Manchester United",
@@ -24,13 +24,22 @@
       "name": "Brentford",
       "abbreviation": "BRE"
     },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
+    "home_score": 0,
+    "away_score": 4,
+    "period_scores": {
+      "home": [
+        0,
+        0
+      ],
+      "away": [
+        2,
+        2
+      ]
+    },
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": "regulation",
+    "winner": "soccer-brentford",
     "venue": {
       "name": "Old Trafford",
       "city": "Manchester",
@@ -39,9 +48,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-28T15:31:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
+    "updated_at": "2026-11-28T16:54:01Z"
   },
   {
     "game_id": "epl-20261128-cov-lee",
@@ -54,10 +61,10 @@
     "leg": null,
     "date": "2026-11-28",
     "start_time": "2026-11-28T15:00:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
+    "status": "final",
+    "status_detail": null,
+    "period": 2,
+    "clock": null,
     "home_team": {
       "team_id": "soccer-leeds-united",
       "name": "Leeds United",
@@ -68,13 +75,22 @@
       "name": "Coventry City",
       "abbreviation": "COV"
     },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
+    "home_score": 3,
+    "away_score": 0,
+    "period_scores": {
+      "home": [
+        2,
+        1
+      ],
+      "away": [
+        0,
+        0
+      ]
+    },
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": "regulation",
+    "winner": "soccer-leeds-united",
     "venue": {
       "name": "Elland Road",
       "city": "Leeds",
@@ -83,9 +99,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-28T15:30:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
+    "updated_at": "2026-11-28T16:51:31Z"
   },
   {
     "game_id": "epl-20261128-avl-ips",
@@ -98,9 +112,9 @@
     "leg": null,
     "date": "2026-11-28",
     "start_time": "2026-11-28T17:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-ipswich-town",
@@ -112,12 +126,21 @@
       "name": "Aston Villa",
       "abbreviation": "AVL"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        1,
+        1
+      ],
+      "away": [
+        2,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Portman Road",
@@ -127,10 +150,10 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-28T19:23:01Z"
   },
   {
-    "game_id": "laliga-20261129-ray-bet",
+    "game_id": "laliga-20261129-osa-val",
     "league": "laliga",
     "sport": "soccer",
     "season": 2026,
@@ -138,116 +161,21 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-11-28",
-    "start_time": "2026-11-28T13:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-real-betis",
-      "name": "Real Betis",
-      "abbreviation": "BET"
-    },
-    "away_team": {
-      "team_id": "soccer-rayo-vallecano",
-      "name": "Rayo Vallecano",
-      "abbreviation": "RAY"
-    },
-    "home_score": 0,
-    "away_score": 1,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        0,
-        1
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-rayo-vallecano",
-    "venue": {
-      "name": "Estadio La Cartuja",
-      "city": "Sevilla",
-      "state": null,
-      "country": "ES"
-    },
-    "neutral_site": false,
-    "original_date": "2026-11-29",
-    "updated_at": "2026-11-28T15:00:01Z"
-  },
-  {
-    "game_id": "laliga-20261129-ath-mcf",
-    "league": "laliga",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-11-28",
-    "start_time": "2026-11-28T15:15:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-malaga",
-      "name": "Málaga",
-      "abbreviation": "MCF"
-    },
-    "away_team": {
-      "team_id": "soccer-athletic-club",
-      "name": "Athletic Club",
-      "abbreviation": "ATH"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "La Rosaleda",
-      "city": "Malaga",
-      "state": null,
-      "country": "ES"
-    },
-    "neutral_site": false,
-    "original_date": "2026-11-29",
-    "updated_at": "2026-11-28T15:31:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "laliga-20261129-atm-elc",
-    "league": "laliga",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-11-28",
-    "start_time": "2026-11-28T17:30:00Z",
+    "date": "2026-11-29",
+    "start_time": "2026-11-29T13:00:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-elche",
-      "name": "Elche",
-      "abbreviation": "ELC"
+      "team_id": "soccer-valencia",
+      "name": "Valencia",
+      "abbreviation": "VAL"
     },
     "away_team": {
-      "team_id": "soccer-atletico-madrid",
-      "name": "Atlético Madrid",
-      "abbreviation": "ATM"
+      "team_id": "soccer-osasuna",
+      "name": "Osasuna",
+      "abbreviation": "OSA"
     },
     "home_score": null,
     "away_score": null,
@@ -257,17 +185,17 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Estadio Martínez Valero",
-      "city": "Elche",
+      "name": "Mestalla Stadium",
+      "city": "Manises",
       "state": null,
       "country": "ES"
     },
     "neutral_site": false,
-    "original_date": "2026-11-29",
+    "original_date": null,
     "updated_at": "2026-11-06T15:13:56Z"
   },
   {
-    "game_id": "laliga-20261129-ala-rma",
+    "game_id": "laliga-20261129-bar-dep",
     "league": "laliga",
     "sport": "soccer",
     "season": 2026,
@@ -275,21 +203,21 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-11-28",
-    "start_time": "2026-11-28T20:00:00Z",
+    "date": "2026-11-29",
+    "start_time": "2026-11-29T15:15:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-real-madrid",
-      "name": "Real Madrid",
-      "abbreviation": "RMA"
+      "team_id": "soccer-deportivo",
+      "name": "Deportivo",
+      "abbreviation": "DEP"
     },
     "away_team": {
-      "team_id": "soccer-alaves",
-      "name": "Alavés",
-      "abbreviation": "ALA"
+      "team_id": "soccer-barcelona",
+      "name": "Barcelona",
+      "abbreviation": "BAR"
     },
     "home_score": null,
     "away_score": null,
@@ -299,13 +227,97 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Santiago Bernabéu",
-      "city": "Madrid",
+      "name": "Riazor",
+      "city": "La Coruña",
       "state": null,
       "country": "ES"
     },
     "neutral_site": false,
-    "original_date": "2026-11-29",
+    "original_date": null,
     "updated_at": "2026-11-06T15:13:56Z"
+  },
+  {
+    "game_id": "laliga-20261129-vil-cel",
+    "league": "laliga",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-11-29",
+    "start_time": "2026-11-29T17:30:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-celta-vigo",
+      "name": "Celta Vigo",
+      "abbreviation": "CEL"
+    },
+    "away_team": {
+      "team_id": "soccer-villarreal",
+      "name": "Villarreal",
+      "abbreviation": "VIL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Balaidos",
+      "city": "Vigo",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-11-06T15:13:56Z"
+  },
+  {
+    "game_id": "laliga-20261129-sev-rso",
+    "league": "laliga",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-11-29",
+    "start_time": "2026-11-29T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-real-sociedad",
+      "name": "Real Sociedad",
+      "abbreviation": "RSO"
+    },
+    "away_team": {
+      "team_id": "soccer-sevilla",
+      "name": "Sevilla",
+      "abbreviation": "SEV"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Reale Arena",
+      "city": "San Sebastian",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:17Z"
   }
 ]
