@@ -10,9 +10,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T12:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-everton",
@@ -24,12 +24,21 @@
       "name": "Liverpool",
       "abbreviation": "LIV"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        1,
+        0
+      ],
+      "away": [
+        1,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Hill Dickinson Stadium",
@@ -39,7 +48,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T13:53:01Z"
   },
   {
     "game_id": "epl-20261129-bou-ful",
@@ -52,9 +61,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T14:05:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-fulham",
@@ -66,13 +75,22 @@
       "name": "AFC Bournemouth",
       "abbreviation": "BOU"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        1,
+        0
+      ],
+      "away": [
+        1,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-afc-bournemouth",
     "venue": {
       "name": "Craven Cottage",
       "city": "London",
@@ -81,7 +99,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T16:04:01Z"
   },
   {
     "game_id": "epl-20261129-hul-cry",
@@ -94,9 +112,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T14:05:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-crystal-palace",
@@ -108,13 +126,22 @@
       "name": "Hull City",
       "abbreviation": "HUL"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 3,
+    "period_scores": {
+      "home": [
+        0,
+        2
+      ],
+      "away": [
+        1,
+        2
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-hull-city",
     "venue": {
       "name": "Selhurst Park",
       "city": "London",
@@ -123,7 +150,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T16:02:01Z"
   },
   {
     "game_id": "epl-20261129-new-bha",
@@ -136,9 +163,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T14:05:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-brighton-hove-albion",
@@ -150,13 +177,22 @@
       "name": "Newcastle United",
       "abbreviation": "NEW"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 0,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        0,
+        0
+      ],
+      "away": [
+        1,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-newcastle-united",
     "venue": {
       "name": "American Express Stadium",
       "city": "Falmer",
@@ -165,7 +201,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T16:00:31Z"
   },
   {
     "game_id": "epl-20261129-tot-sun",
@@ -178,9 +214,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T14:05:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-sunderland",
@@ -192,13 +228,22 @@
       "name": "Tottenham Hotspur",
       "abbreviation": "TOT"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 0,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        0,
+        0
+      ],
+      "away": [
+        1,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-tottenham-hotspur",
     "venue": {
       "name": "Stadium of Light",
       "city": "Sunderland",
@@ -207,7 +252,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T16:01:30Z"
   },
   {
     "game_id": "epl-20261129-mnc-ars",
@@ -220,9 +265,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T16:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-arsenal",
@@ -234,12 +279,21 @@
       "name": "Manchester City",
       "abbreviation": "MNC"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        1,
+        1
+      ],
+      "away": [
+        1,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Emirates Stadium",
@@ -249,7 +303,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-11-29T18:28:01Z"
   },
   {
     "game_id": "laliga-20261129-osa-val",
@@ -262,9 +316,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T13:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-valencia",
@@ -276,12 +330,21 @@
       "name": "Osasuna",
       "abbreviation": "OSA"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        0,
+        1
+      ],
+      "away": [
+        0,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Mestalla Stadium",
@@ -291,7 +354,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-06T15:13:56Z"
+    "updated_at": "2026-11-29T14:55:01Z"
   },
   {
     "game_id": "laliga-20261129-bar-dep",
@@ -304,9 +367,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T15:15:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-deportivo",
@@ -318,13 +381,22 @@
       "name": "Barcelona",
       "abbreviation": "BAR"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 5,
+    "period_scores": {
+      "home": [
+        1,
+        0
+      ],
+      "away": [
+        2,
+        3
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-barcelona",
     "venue": {
       "name": "Riazor",
       "city": "La Coruña",
@@ -333,7 +405,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-06T15:13:56Z"
+    "updated_at": "2026-11-29T17:12:31Z"
   },
   {
     "game_id": "laliga-20261129-vil-cel",
@@ -346,9 +418,9 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T17:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-celta-vigo",
@@ -360,13 +432,22 @@
       "name": "Villarreal",
       "abbreviation": "VIL"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        1,
+        0
+      ],
+      "away": [
+        1,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-villarreal",
     "venue": {
       "name": "Balaidos",
       "city": "Vigo",
@@ -375,7 +456,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-06T15:13:56Z"
+    "updated_at": "2026-11-29T19:26:31Z"
   },
   {
     "game_id": "laliga-20261129-sev-rso",
@@ -388,10 +469,10 @@
     "leg": null,
     "date": "2026-11-29",
     "start_time": "2026-11-29T20:00:00Z",
-    "status": "scheduled",
-    "status_detail": null,
-    "period": null,
-    "clock": null,
+    "status": "in_progress",
+    "status_detail": "This field is for premium subscribers only.",
+    "period": "This field is for premium subscribers only.",
+    "clock": "This field is for premium subscribers only.",
     "home_team": {
       "team_id": "soccer-real-sociedad",
       "name": "Real Sociedad",
@@ -402,11 +483,11 @@
       "name": "Sevilla",
       "abbreviation": "SEV"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
-    "penalty_scores": null,
-    "aggregate_scores": null,
+    "home_score": "This field is for premium subscribers only.",
+    "away_score": "This field is for premium subscribers only.",
+    "period_scores": "This field is for premium subscribers only.",
+    "penalty_scores": "This field is for premium subscribers only.",
+    "aggregate_scores": "This field is for premium subscribers only.",
     "decided_in": null,
     "winner": null,
     "venue": {
@@ -417,6 +498,8 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:17Z"
+    "updated_at": "2026-11-29T20:30:01Z",
+    "hits": "This field is for premium subscribers only.",
+    "errors": "This field is for premium subscribers only."
   }
 ]
