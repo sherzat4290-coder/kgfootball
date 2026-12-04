@@ -1,28 +1,28 @@
 [
   {
-    "game_id": "epl-20261203-ful-tot",
-    "league": "epl",
+    "game_id": "laliga-20261206-esp-ala",
+    "league": "laliga",
     "sport": "soccer",
     "season": 2026,
     "season_label": "2026-27",
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-03",
-    "start_time": "2026-12-03T20:00:00Z",
+    "date": "2026-12-04",
+    "start_time": "2026-12-04T20:00:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-tottenham-hotspur",
-      "name": "Tottenham Hotspur",
-      "abbreviation": "TOT"
+      "team_id": "soccer-alaves",
+      "name": "Alavés",
+      "abbreviation": "ALA"
     },
     "away_team": {
-      "team_id": "soccer-fulham",
-      "name": "Fulham",
-      "abbreviation": "FUL"
+      "team_id": "soccer-espanyol",
+      "name": "Espanyol",
+      "abbreviation": "ESP"
     },
     "home_score": null,
     "away_score": null,
@@ -32,13 +32,13 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Tottenham Hotspur Stadium",
-      "city": "London",
+      "name": "Mendizorrotza",
+      "city": "Vitoria-Gasteiz",
       "state": null,
-      "country": "GB"
+      "country": "ES"
     },
     "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "original_date": "2026-12-06",
+    "updated_at": "2026-11-15T19:13:56Z"
   }
 ]
