@@ -10,10 +10,10 @@
     "leg": null,
     "date": "2026-12-04",
     "start_time": "2026-12-04T20:00:00Z",
-    "status": "scheduled",
-    "status_detail": null,
-    "period": null,
-    "clock": null,
+    "status": "in_progress",
+    "status_detail": "This field is for premium subscribers only.",
+    "period": "This field is for premium subscribers only.",
+    "clock": "This field is for premium subscribers only.",
     "home_team": {
       "team_id": "soccer-alaves",
       "name": "Alavés",
@@ -24,11 +24,11 @@
       "name": "Espanyol",
       "abbreviation": "ESP"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
-    "penalty_scores": null,
-    "aggregate_scores": null,
+    "home_score": "This field is for premium subscribers only.",
+    "away_score": "This field is for premium subscribers only.",
+    "period_scores": "This field is for premium subscribers only.",
+    "penalty_scores": "This field is for premium subscribers only.",
+    "aggregate_scores": "This field is for premium subscribers only.",
     "decided_in": null,
     "winner": null,
     "venue": {
@@ -39,6 +39,8 @@
     },
     "neutral_site": false,
     "original_date": "2026-12-06",
-    "updated_at": "2026-11-15T19:13:56Z"
+    "updated_at": "2026-12-04T20:50:30Z",
+    "hits": "This field is for premium subscribers only.",
+    "errors": "This field is for premium subscribers only."
   }
 ]
