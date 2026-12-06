@@ -10,9 +10,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T14:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-everton",
@@ -24,12 +24,21 @@
       "name": "Fulham",
       "abbreviation": "FUL"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 2,
+    "period_scores": {
+      "home": [
+        1,
+        1
+      ],
+      "away": [
+        1,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Hill Dickinson Stadium",
@@ -39,7 +48,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-06T15:54:01Z"
   },
   {
     "game_id": "epl-20261206-sun-new",
@@ -52,9 +61,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T14:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-newcastle-united",
@@ -66,13 +75,22 @@
       "name": "Sunderland",
       "abbreviation": "SUN"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 0,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        0,
+        0
+      ],
+      "away": [
+        1,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-sunderland",
     "venue": {
       "name": "St. James' Park",
       "city": "Newcastle-upon-Tyne",
@@ -81,7 +99,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-06T15:58:31Z"
   },
   {
     "game_id": "epl-20261206-ars-tot",
@@ -94,9 +112,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T16:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-tottenham-hotspur",
@@ -108,12 +126,21 @@
       "name": "Arsenal",
       "abbreviation": "ARS"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        1,
+        0
+      ],
+      "away": [
+        0,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Tottenham Hotspur Stadium",
@@ -123,7 +150,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-06T18:22:01Z"
   },
   {
     "game_id": "laliga-20261206-elc-osa",
@@ -136,9 +163,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T13:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-osasuna",
@@ -150,13 +177,22 @@
       "name": "Elche",
       "abbreviation": "ELC"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 0,
+    "period_scores": {
+      "home": [
+        1,
+        1
+      ],
+      "away": [
+        0,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-osasuna",
     "venue": {
       "name": "El Sadar",
       "city": "Pamplona",
@@ -165,7 +201,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-15T19:13:56Z"
+    "updated_at": "2026-12-06T14:53:01Z"
   },
   {
     "game_id": "laliga-20261206-rma-ath",
@@ -178,9 +214,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T15:15:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-athletic-club",
@@ -192,12 +228,21 @@
       "name": "Real Madrid",
       "abbreviation": "RMA"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        0,
+        1
+      ],
+      "away": [
+        0,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "San Mamés",
@@ -207,7 +252,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-15T19:13:56Z"
+    "updated_at": "2026-12-06T17:13:31Z"
   },
   {
     "game_id": "laliga-20261206-val-get",
@@ -220,9 +265,9 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T17:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-getafe",
@@ -234,13 +279,22 @@
       "name": "Valencia",
       "abbreviation": "VAL"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 0,
+    "away_score": 3,
+    "period_scores": {
+      "home": [
+        0,
+        0
+      ],
+      "away": [
+        0,
+        3
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-valencia",
     "venue": {
       "name": "Estadio Coliseum",
       "city": "Getafe",
@@ -249,7 +303,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-11-15T19:13:56Z"
+    "updated_at": "2026-12-06T19:25:31Z"
   },
   {
     "game_id": "laliga-20261206-bet-atm",
@@ -262,10 +316,10 @@
     "leg": null,
     "date": "2026-12-06",
     "start_time": "2026-12-06T20:00:00Z",
-    "status": "scheduled",
-    "status_detail": null,
-    "period": null,
-    "clock": null,
+    "status": "in_progress",
+    "status_detail": "This field is for premium subscribers only.",
+    "period": "This field is for premium subscribers only.",
+    "clock": "This field is for premium subscribers only.",
     "home_team": {
       "team_id": "soccer-atletico-madrid",
       "name": "Atlético Madrid",
@@ -276,11 +330,11 @@
       "name": "Real Betis",
       "abbreviation": "BET"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
-    "penalty_scores": null,
-    "aggregate_scores": null,
+    "home_score": "This field is for premium subscribers only.",
+    "away_score": "This field is for premium subscribers only.",
+    "period_scores": "This field is for premium subscribers only.",
+    "penalty_scores": "This field is for premium subscribers only.",
+    "aggregate_scores": "This field is for premium subscribers only.",
     "decided_in": null,
     "winner": null,
     "venue": {
@@ -291,6 +345,8 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:17Z"
+    "updated_at": "2026-12-06T20:31:01Z",
+    "hits": "This field is for premium subscribers only.",
+    "errors": "This field is for premium subscribers only."
   }
 ]
