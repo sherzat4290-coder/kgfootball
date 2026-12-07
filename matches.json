@@ -1,159 +1,6 @@
 [
   {
-    "game_id": "epl-20261206-ful-eve",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T14:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-everton",
-      "name": "Everton",
-      "abbreviation": "EVE"
-    },
-    "away_team": {
-      "team_id": "soccer-fulham",
-      "name": "Fulham",
-      "abbreviation": "FUL"
-    },
-    "home_score": 2,
-    "away_score": 2,
-    "period_scores": {
-      "home": [
-        1,
-        1
-      ],
-      "away": [
-        1,
-        1
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": null,
-    "venue": {
-      "name": "Hill Dickinson Stadium",
-      "city": "Liverpool",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T15:54:01Z"
-  },
-  {
-    "game_id": "epl-20261206-sun-new",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T14:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-newcastle-united",
-      "name": "Newcastle United",
-      "abbreviation": "NEW"
-    },
-    "away_team": {
-      "team_id": "soccer-sunderland",
-      "name": "Sunderland",
-      "abbreviation": "SUN"
-    },
-    "home_score": 0,
-    "away_score": 1,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        1,
-        0
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-sunderland",
-    "venue": {
-      "name": "St. James' Park",
-      "city": "Newcastle-upon-Tyne",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T15:58:31Z"
-  },
-  {
-    "game_id": "epl-20261206-ars-tot",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T16:30:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-tottenham-hotspur",
-      "name": "Tottenham Hotspur",
-      "abbreviation": "TOT"
-    },
-    "away_team": {
-      "team_id": "soccer-arsenal",
-      "name": "Arsenal",
-      "abbreviation": "ARS"
-    },
-    "home_score": 1,
-    "away_score": 1,
-    "period_scores": {
-      "home": [
-        1,
-        0
-      ],
-      "away": [
-        0,
-        1
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": null,
-    "venue": {
-      "name": "Tottenham Hotspur Stadium",
-      "city": "London",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T18:22:01Z"
-  },
-  {
-    "game_id": "laliga-20261206-elc-osa",
+    "game_id": "laliga-20261206-mcf-sev",
     "league": "laliga",
     "sport": "soccer",
     "season": 2026,
@@ -161,192 +8,37 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T13:00:00Z",
-    "status": "final",
+    "date": "2026-12-07",
+    "start_time": "2026-12-07T20:00:00Z",
+    "status": "scheduled",
     "status_detail": null,
-    "period": 2,
+    "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-osasuna",
-      "name": "Osasuna",
-      "abbreviation": "OSA"
+      "team_id": "soccer-sevilla",
+      "name": "Sevilla",
+      "abbreviation": "SEV"
     },
     "away_team": {
-      "team_id": "soccer-elche",
-      "name": "Elche",
-      "abbreviation": "ELC"
+      "team_id": "soccer-malaga",
+      "name": "Málaga",
+      "abbreviation": "MCF"
     },
-    "home_score": 2,
-    "away_score": 0,
-    "period_scores": {
-      "home": [
-        1,
-        1
-      ],
-      "away": [
-        0,
-        0
-      ]
-    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-osasuna",
-    "venue": {
-      "name": "El Sadar",
-      "city": "Pamplona",
-      "state": null,
-      "country": "ES"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T14:53:01Z"
-  },
-  {
-    "game_id": "laliga-20261206-rma-ath",
-    "league": "laliga",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T15:15:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-athletic-club",
-      "name": "Athletic Club",
-      "abbreviation": "ATH"
-    },
-    "away_team": {
-      "team_id": "soccer-real-madrid",
-      "name": "Real Madrid",
-      "abbreviation": "RMA"
-    },
-    "home_score": 1,
-    "away_score": 1,
-    "period_scores": {
-      "home": [
-        0,
-        1
-      ],
-      "away": [
-        0,
-        1
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": null,
-    "venue": {
-      "name": "San Mamés",
-      "city": "Bilbao",
-      "state": null,
-      "country": "ES"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T17:13:31Z"
-  },
-  {
-    "game_id": "laliga-20261206-val-get",
-    "league": "laliga",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T17:30:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-getafe",
-      "name": "Getafe",
-      "abbreviation": "GET"
-    },
-    "away_team": {
-      "team_id": "soccer-valencia",
-      "name": "Valencia",
-      "abbreviation": "VAL"
-    },
-    "home_score": 0,
-    "away_score": 3,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        0,
-        3
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-valencia",
-    "venue": {
-      "name": "Estadio Coliseum",
-      "city": "Getafe",
-      "state": null,
-      "country": "ES"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T19:25:31Z"
-  },
-  {
-    "game_id": "laliga-20261206-bet-atm",
-    "league": "laliga",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-06",
-    "start_time": "2026-12-06T20:00:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-atletico-madrid",
-      "name": "Atlético Madrid",
-      "abbreviation": "ATM"
-    },
-    "away_team": {
-      "team_id": "soccer-real-betis",
-      "name": "Real Betis",
-      "abbreviation": "BET"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Riyadh Air Metropolitano",
-      "city": "Madrid",
+      "name": "Ramón Sánchez Pizjuán Stadium",
+      "city": "Sevilla",
       "state": null,
       "country": "ES"
     },
     "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-06T20:31:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
+    "original_date": "2026-12-06",
+    "updated_at": "2026-11-15T19:13:56Z"
   }
 ]
