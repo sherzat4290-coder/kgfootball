@@ -1,28 +1,28 @@
 [
   {
-    "game_id": "laliga-20261206-mcf-sev",
-    "league": "laliga",
+    "game_id": "ucl-20261208-fey-vfk",
+    "league": "ucl",
     "sport": "soccer",
     "season": 2026,
     "season_label": "2026-27",
-    "season_type": "regular",
+    "season_type": "league_phase",
     "round": null,
     "leg": null,
-    "date": "2026-12-07",
-    "start_time": "2026-12-07T20:00:00Z",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T17:45:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-sevilla",
-      "name": "Sevilla",
-      "abbreviation": "SEV"
+      "team_id": "soccer-viking-fk",
+      "name": "Viking FK",
+      "abbreviation": "VFK"
     },
     "away_team": {
-      "team_id": "soccer-malaga",
-      "name": "Málaga",
-      "abbreviation": "MCF"
+      "team_id": "soccer-feyenoord-rotterdam",
+      "name": "Feyenoord Rotterdam",
+      "abbreviation": "FEY"
     },
     "home_score": null,
     "away_score": null,
@@ -32,13 +32,349 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Ramón Sánchez Pizjuán Stadium",
-      "city": "Sevilla",
+      "name": "Viking Stadion",
+      "city": "Stavanger",
+      "state": null,
+      "country": "NO"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-sab-vil",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T17:45:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-villarreal",
+      "name": "Villarreal",
+      "abbreviation": "VIL"
+    },
+    "away_team": {
+      "team_id": "soccer-sabah-fk",
+      "name": "Sabah FK",
+      "abbreviation": "SAB"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Estadio de la Cerámica",
+      "city": "Villarreal",
       "state": null,
       "country": "ES"
     },
     "neutral_site": false,
-    "original_date": "2026-12-06",
-    "updated_at": "2026-11-15T19:13:56Z"
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-bru-nap",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-napoli",
+      "name": "Napoli",
+      "abbreviation": "NAP"
+    },
+    "away_team": {
+      "team_id": "soccer-club-brugge",
+      "name": "Club Brugge",
+      "abbreviation": "BRU"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Stadio Diego Armando Maradona",
+      "city": "Napoli",
+      "state": null,
+      "country": "IT"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-gal-aek",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-aek-athens",
+      "name": "AEK Athens",
+      "abbreviation": "AEK"
+    },
+    "away_team": {
+      "team_id": "soccer-galatasaray",
+      "name": "Galatasaray",
+      "abbreviation": "GAL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "OPAP Arena",
+      "city": "Athens",
+      "state": null,
+      "country": "GR"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-mnc-bar",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-barcelona",
+      "name": "Barcelona",
+      "abbreviation": "BAR"
+    },
+    "away_team": {
+      "team_id": "soccer-manchester-city",
+      "name": "Manchester City",
+      "abbreviation": "MNC"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Spotify Camp Nou",
+      "city": "Barcelona",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-psg-avl",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-aston-villa",
+      "name": "Aston Villa",
+      "abbreviation": "AVL"
+    },
+    "away_team": {
+      "team_id": "soccer-paris-saint-germain",
+      "name": "Paris Saint-Germain",
+      "abbreviation": "PSG"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Villa Park",
+      "city": "Birmingham",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-rbl-man",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-manchester-united",
+      "name": "Manchester United",
+      "abbreviation": "MAN"
+    },
+    "away_team": {
+      "team_id": "soccer-rb-leipzig",
+      "name": "RB Leipzig",
+      "abbreviation": "RBL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Old Trafford",
+      "city": "Manchester",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-scp-roma",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-as-roma",
+      "name": "AS Roma",
+      "abbreviation": "ROMA"
+    },
+    "away_team": {
+      "team_id": "soccer-sporting-cp",
+      "name": "Sporting CP",
+      "abbreviation": "SCP"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Olimpico",
+      "city": "Roma",
+      "state": null,
+      "country": "IT"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
+  },
+  {
+    "game_id": "ucl-20261208-slp-mun",
+    "league": "ucl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "league_phase",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-bayern-munich",
+      "name": "Bayern Munich",
+      "abbreviation": "MUN"
+    },
+    "away_team": {
+      "team_id": "soccer-slavia-prague",
+      "name": "Slavia Prague",
+      "abbreviation": "SLP"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Allianz Arena",
+      "city": "München",
+      "state": null,
+      "country": "DE"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-28T04:01:32Z"
   }
 ]
