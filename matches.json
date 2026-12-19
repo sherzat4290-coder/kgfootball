@@ -1,6 +1,6 @@
 [
   {
-    "game_id": "epl-20261214-tot-hul",
+    "game_id": "epl-20261219-new-bre",
     "league": "epl",
     "sport": "soccer",
     "season": 2026,
@@ -8,16 +8,184 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-14",
-    "start_time": "2026-12-14T20:00:00Z",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T12:30:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
+      "team_id": "soccer-brentford",
+      "name": "Brentford",
+      "abbreviation": "BRE"
+    },
+    "away_team": {
+      "team_id": "soccer-newcastle-united",
+      "name": "Newcastle United",
+      "abbreviation": "NEW"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Gtech Community Stadium",
+      "city": "Brentford",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261219-cov-bou",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-afc-bournemouth",
+      "name": "AFC Bournemouth",
+      "abbreviation": "BOU"
+    },
+    "away_team": {
+      "team_id": "soccer-coventry-city",
+      "name": "Coventry City",
+      "abbreviation": "COV"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Vitality Stadium",
+      "city": "Bournemouth",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261219-ful-lee",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-leeds-united",
+      "name": "Leeds United",
+      "abbreviation": "LEE"
+    },
+    "away_team": {
+      "team_id": "soccer-fulham",
+      "name": "Fulham",
+      "abbreviation": "FUL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Elland Road",
+      "city": "Leeds",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261219-hul-mnc",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-manchester-city",
+      "name": "Manchester City",
+      "abbreviation": "MNC"
+    },
+    "away_team": {
       "team_id": "soccer-hull-city",
       "name": "Hull City",
       "abbreviation": "HUL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Etihad Stadium",
+      "city": "Manchester",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261219-tot-liv",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T17:30:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-liverpool",
+      "name": "Liverpool",
+      "abbreviation": "LIV"
     },
     "away_team": {
       "team_id": "soccer-tottenham-hotspur",
@@ -32,8 +200,8 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "The MKM Stadium",
-      "city": "Hull",
+      "name": "Anfield",
+      "city": "Liverpool",
       "state": null,
       "country": "GB"
     },
@@ -42,7 +210,7 @@
     "updated_at": "2026-10-27T23:14:11Z"
   },
   {
-    "game_id": "laliga-20261213-cel-esp",
+    "game_id": "laliga-20261220-rac-sev",
     "league": "laliga",
     "sport": "soccer",
     "season": 2026,
@@ -50,21 +218,21 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-14",
-    "start_time": "2026-12-14T20:00:00Z",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T13:00:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-espanyol",
-      "name": "Espanyol",
-      "abbreviation": "ESP"
+      "team_id": "soccer-sevilla",
+      "name": "Sevilla",
+      "abbreviation": "SEV"
     },
     "away_team": {
-      "team_id": "soccer-celta-vigo",
-      "name": "Celta Vigo",
-      "abbreviation": "CEL"
+      "team_id": "soccer-racing-santander",
+      "name": "Racing Santander",
+      "abbreviation": "RAC"
     },
     "home_score": null,
     "away_score": null,
@@ -74,13 +242,139 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "RCDE Stadium",
+      "name": "Ramón Sánchez Pizjuán Stadium",
+      "city": "Sevilla",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": "2026-12-20",
+    "updated_at": "2026-11-30T12:13:56Z"
+  },
+  {
+    "game_id": "laliga-20261220-esp-val",
+    "league": "laliga",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T15:15:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-valencia",
+      "name": "Valencia",
+      "abbreviation": "VAL"
+    },
+    "away_team": {
+      "team_id": "soccer-espanyol",
+      "name": "Espanyol",
+      "abbreviation": "ESP"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Mestalla Stadium",
+      "city": "Manises",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": "2026-12-20",
+    "updated_at": "2026-11-30T12:13:56Z"
+  },
+  {
+    "game_id": "laliga-20261220-vil-osa",
+    "league": "laliga",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T17:30:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-osasuna",
+      "name": "Osasuna",
+      "abbreviation": "OSA"
+    },
+    "away_team": {
+      "team_id": "soccer-villarreal",
+      "name": "Villarreal",
+      "abbreviation": "VIL"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "El Sadar",
+      "city": "Pamplona",
+      "state": null,
+      "country": "ES"
+    },
+    "neutral_site": false,
+    "original_date": "2026-12-20",
+    "updated_at": "2026-11-30T12:13:56Z"
+  },
+  {
+    "game_id": "laliga-20261220-rso-bar",
+    "league": "laliga",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-barcelona",
+      "name": "Barcelona",
+      "abbreviation": "BAR"
+    },
+    "away_team": {
+      "team_id": "soccer-real-sociedad",
+      "name": "Real Sociedad",
+      "abbreviation": "RSO"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Spotify Camp Nou",
       "city": "Barcelona",
       "state": null,
       "country": "ES"
     },
     "neutral_site": false,
-    "original_date": "2026-12-13",
-    "updated_at": "2026-11-23T10:13:56Z"
+    "original_date": "2026-12-20",
+    "updated_at": "2026-11-30T12:13:56Z"
   }
 ]
