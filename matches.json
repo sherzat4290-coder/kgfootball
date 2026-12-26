@@ -1,6 +1,6 @@
 [
   {
-    "game_id": "epl-20261221-avl-che",
+    "game_id": "epl-20261226-lee-avl",
     "league": "epl",
     "sport": "soccer",
     "season": 2026,
@@ -8,21 +8,21 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-21",
-    "start_time": "2026-12-21T20:00:00Z",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T12:30:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-chelsea",
-      "name": "Chelsea",
-      "abbreviation": "CHE"
-    },
-    "away_team": {
       "team_id": "soccer-aston-villa",
       "name": "Aston Villa",
       "abbreviation": "AVL"
+    },
+    "away_team": {
+      "team_id": "soccer-leeds-united",
+      "name": "Leeds United",
+      "abbreviation": "LEE"
     },
     "home_score": null,
     "away_score": null,
@@ -32,7 +32,49 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Stamford Bridge",
+      "name": "Villa Park",
+      "city": "Birmingham",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261226-bha-ful",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-fulham",
+      "name": "Fulham",
+      "abbreviation": "FUL"
+    },
+    "away_team": {
+      "team_id": "soccer-brighton-hove-albion",
+      "name": "Brighton & Hove Albion",
+      "abbreviation": "BHA"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Craven Cottage",
       "city": "London",
       "state": null,
       "country": "GB"
@@ -42,29 +84,29 @@
     "updated_at": "2026-10-27T23:14:11Z"
   },
   {
-    "game_id": "laliga-20261220-bet-ath",
-    "league": "laliga",
+    "game_id": "epl-20261226-bou-tot",
+    "league": "epl",
     "sport": "soccer",
     "season": 2026,
     "season_label": "2026-27",
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-21",
-    "start_time": "2026-12-21T20:00:00Z",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T15:00:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-athletic-club",
-      "name": "Athletic Club",
-      "abbreviation": "ATH"
+      "team_id": "soccer-tottenham-hotspur",
+      "name": "Tottenham Hotspur",
+      "abbreviation": "TOT"
     },
     "away_team": {
-      "team_id": "soccer-real-betis",
-      "name": "Real Betis",
-      "abbreviation": "BET"
+      "team_id": "soccer-afc-bournemouth",
+      "name": "AFC Bournemouth",
+      "abbreviation": "BOU"
     },
     "home_score": null,
     "away_score": null,
@@ -74,13 +116,181 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "San Mamés",
-      "city": "Bilbao",
+      "name": "Tottenham Hotspur Stadium",
+      "city": "London",
       "state": null,
-      "country": "ES"
+      "country": "GB"
     },
     "neutral_site": false,
-    "original_date": "2026-12-20",
-    "updated_at": "2026-11-30T12:13:56Z"
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261226-bre-ips",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-ipswich-town",
+      "name": "Ipswich Town",
+      "abbreviation": "IPS"
+    },
+    "away_team": {
+      "team_id": "soccer-brentford",
+      "name": "Brentford",
+      "abbreviation": "BRE"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Portman Road",
+      "city": "Ipswich",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261226-sun-eve",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T15:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-everton",
+      "name": "Everton",
+      "abbreviation": "EVE"
+    },
+    "away_team": {
+      "team_id": "soccer-sunderland",
+      "name": "Sunderland",
+      "abbreviation": "SUN"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Hill Dickinson Stadium",
+      "city": "Liverpool",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261226-liv-hul",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T17:30:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-hull-city",
+      "name": "Hull City",
+      "abbreviation": "HUL"
+    },
+    "away_team": {
+      "team_id": "soccer-liverpool",
+      "name": "Liverpool",
+      "abbreviation": "LIV"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "The MKM Stadium",
+      "city": "Hull",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261226-mnc-new",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T20:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-newcastle-united",
+      "name": "Newcastle United",
+      "abbreviation": "NEW"
+    },
+    "away_team": {
+      "team_id": "soccer-manchester-city",
+      "name": "Manchester City",
+      "abbreviation": "MNC"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "St. James' Park",
+      "city": "Newcastle-upon-Tyne",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
   }
 ]
