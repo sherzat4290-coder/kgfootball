@@ -10,9 +10,9 @@
     "leg": null,
     "date": "2026-12-27",
     "start_time": "2026-12-27T14:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-coventry-city",
@@ -24,13 +24,22 @@
       "name": "Chelsea",
       "abbreviation": "CHE"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 3,
+    "period_scores": {
+      "home": [
+        0,
+        1
+      ],
+      "away": [
+        1,
+        2
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-chelsea",
     "venue": {
       "name": "Coventry Building Society Arena",
       "city": "Coventry",
@@ -39,7 +48,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-27T15:55:30Z"
   },
   {
     "game_id": "epl-20261227-nfo-man",
@@ -52,9 +61,9 @@
     "leg": null,
     "date": "2026-12-27",
     "start_time": "2026-12-27T16:30:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-manchester-united",
@@ -66,13 +75,22 @@
       "name": "Nottingham Forest",
       "abbreviation": "NFO"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 2,
+    "away_score": 0,
+    "period_scores": {
+      "home": [
+        0,
+        2
+      ],
+      "away": [
+        0,
+        0
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
+    "decided_in": "regulation",
+    "winner": "soccer-manchester-united",
     "venue": {
       "name": "Old Trafford",
       "city": "Manchester",
@@ -81,7 +99,7 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-27T18:24:01Z"
   },
   {
     "game_id": "epl-20261227-ars-cry",
@@ -94,9 +112,9 @@
     "leg": null,
     "date": "2026-12-27",
     "start_time": "2026-12-27T19:00:00Z",
-    "status": "scheduled",
+    "status": "final",
     "status_detail": null,
-    "period": null,
+    "period": 2,
     "clock": null,
     "home_team": {
       "team_id": "soccer-crystal-palace",
@@ -108,12 +126,21 @@
       "name": "Arsenal",
       "abbreviation": "ARS"
     },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
+    "home_score": 1,
+    "away_score": 1,
+    "period_scores": {
+      "home": [
+        0,
+        1
+      ],
+      "away": [
+        0,
+        1
+      ]
+    },
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": null,
+    "decided_in": "regulation",
     "winner": null,
     "venue": {
       "name": "Selhurst Park",
@@ -123,6 +150,6 @@
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-12-27T20:53:31Z"
   }
 ]
