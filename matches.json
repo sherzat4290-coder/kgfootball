@@ -1,6 +1,6 @@
 [
   {
-    "game_id": "epl-20261226-lee-avl",
+    "game_id": "epl-20261227-che-cov",
     "league": "epl",
     "sport": "soccer",
     "season": 2026,
@@ -8,345 +8,121 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T12:30:00Z",
-    "status": "final",
+    "date": "2026-12-27",
+    "start_time": "2026-12-27T14:00:00Z",
+    "status": "scheduled",
     "status_detail": null,
-    "period": 2,
+    "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-aston-villa",
-      "name": "Aston Villa",
-      "abbreviation": "AVL"
+      "team_id": "soccer-coventry-city",
+      "name": "Coventry City",
+      "abbreviation": "COV"
     },
     "away_team": {
-      "team_id": "soccer-leeds-united",
-      "name": "Leeds United",
-      "abbreviation": "LEE"
+      "team_id": "soccer-chelsea",
+      "name": "Chelsea",
+      "abbreviation": "CHE"
     },
-    "home_score": 2,
-    "away_score": 0,
-    "period_scores": {
-      "home": [
-        2,
-        0
-      ],
-      "away": [
-        0,
-        0
-      ]
-    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
     "penalty_scores": null,
     "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-aston-villa",
-    "venue": {
-      "name": "Villa Park",
-      "city": "Birmingham",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T14:22:30Z"
-  },
-  {
-    "game_id": "epl-20261226-bha-ful",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T15:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-fulham",
-      "name": "Fulham",
-      "abbreviation": "FUL"
-    },
-    "away_team": {
-      "team_id": "soccer-brighton-hove-albion",
-      "name": "Brighton & Hove Albion",
-      "abbreviation": "BHA"
-    },
-    "home_score": 0,
-    "away_score": 4,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        1,
-        3
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-brighton-hove-albion",
-    "venue": {
-      "name": "Craven Cottage",
-      "city": "London",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T16:54:01Z"
-  },
-  {
-    "game_id": "epl-20261226-bou-tot",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T15:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-tottenham-hotspur",
-      "name": "Tottenham Hotspur",
-      "abbreviation": "TOT"
-    },
-    "away_team": {
-      "team_id": "soccer-afc-bournemouth",
-      "name": "AFC Bournemouth",
-      "abbreviation": "BOU"
-    },
-    "home_score": 1,
-    "away_score": 0,
-    "period_scores": {
-      "home": [
-        1,
-        0
-      ],
-      "away": [
-        0,
-        0
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-tottenham-hotspur",
-    "venue": {
-      "name": "Tottenham Hotspur Stadium",
-      "city": "London",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T16:54:01Z"
-  },
-  {
-    "game_id": "epl-20261226-bre-ips",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T15:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-ipswich-town",
-      "name": "Ipswich Town",
-      "abbreviation": "IPS"
-    },
-    "away_team": {
-      "team_id": "soccer-brentford",
-      "name": "Brentford",
-      "abbreviation": "BRE"
-    },
-    "home_score": 0,
-    "away_score": 0,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        0,
-        0
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": null,
-    "venue": {
-      "name": "Portman Road",
-      "city": "Ipswich",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T16:57:01Z"
-  },
-  {
-    "game_id": "epl-20261226-sun-eve",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T15:00:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-everton",
-      "name": "Everton",
-      "abbreviation": "EVE"
-    },
-    "away_team": {
-      "team_id": "soccer-sunderland",
-      "name": "Sunderland",
-      "abbreviation": "SUN"
-    },
-    "home_score": 0,
-    "away_score": 2,
-    "period_scores": {
-      "home": [
-        0,
-        0
-      ],
-      "away": [
-        1,
-        1
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": "soccer-sunderland",
-    "venue": {
-      "name": "Hill Dickinson Stadium",
-      "city": "Liverpool",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T16:53:30Z"
-  },
-  {
-    "game_id": "epl-20261226-liv-hul",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T17:30:00Z",
-    "status": "final",
-    "status_detail": null,
-    "period": 2,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-hull-city",
-      "name": "Hull City",
-      "abbreviation": "HUL"
-    },
-    "away_team": {
-      "team_id": "soccer-liverpool",
-      "name": "Liverpool",
-      "abbreviation": "LIV"
-    },
-    "home_score": 1,
-    "away_score": 1,
-    "period_scores": {
-      "home": [
-        0,
-        1
-      ],
-      "away": [
-        1,
-        0
-      ]
-    },
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": "regulation",
-    "winner": null,
-    "venue": {
-      "name": "The MKM Stadium",
-      "city": "Hull",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-26T19:24:31Z"
-  },
-  {
-    "game_id": "epl-20261226-mnc-new",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-26",
-    "start_time": "2026-12-26T20:00:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-newcastle-united",
-      "name": "Newcastle United",
-      "abbreviation": "NEW"
-    },
-    "away_team": {
-      "team_id": "soccer-manchester-city",
-      "name": "Manchester City",
-      "abbreviation": "MNC"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "St. James' Park",
-      "city": "Newcastle-upon-Tyne",
+      "name": "Coventry Building Society Arena",
+      "city": "Coventry",
       "state": null,
       "country": "GB"
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-12-26T21:49:30Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261227-nfo-man",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-27",
+    "start_time": "2026-12-27T16:30:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-manchester-united",
+      "name": "Manchester United",
+      "abbreviation": "MAN"
+    },
+    "away_team": {
+      "team_id": "soccer-nottingham-forest",
+      "name": "Nottingham Forest",
+      "abbreviation": "NFO"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Old Trafford",
+      "city": "Manchester",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
+  },
+  {
+    "game_id": "epl-20261227-ars-cry",
+    "league": "epl",
+    "sport": "soccer",
+    "season": 2026,
+    "season_label": "2026-27",
+    "season_type": "regular",
+    "round": null,
+    "leg": null,
+    "date": "2026-12-27",
+    "start_time": "2026-12-27T19:00:00Z",
+    "status": "scheduled",
+    "status_detail": null,
+    "period": null,
+    "clock": null,
+    "home_team": {
+      "team_id": "soccer-crystal-palace",
+      "name": "Crystal Palace",
+      "abbreviation": "CRY"
+    },
+    "away_team": {
+      "team_id": "soccer-arsenal",
+      "name": "Arsenal",
+      "abbreviation": "ARS"
+    },
+    "home_score": null,
+    "away_score": null,
+    "period_scores": null,
+    "penalty_scores": null,
+    "aggregate_scores": null,
+    "decided_in": null,
+    "winner": null,
+    "venue": {
+      "name": "Selhurst Park",
+      "city": "London",
+      "state": null,
+      "country": "GB"
+    },
+    "neutral_site": false,
+    "original_date": null,
+    "updated_at": "2026-10-27T23:14:11Z"
   }
 ]
