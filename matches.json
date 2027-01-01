@@ -1,6 +1,6 @@
 [
   {
-    "game_id": "epl-20261230-ars-ful",
+    "game_id": "epl-20270101-eve-lee",
     "league": "epl",
     "sport": "soccer",
     "season": 2026,
@@ -8,241 +8,21 @@
     "season_type": "regular",
     "round": null,
     "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T19:30:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-fulham",
-      "name": "Fulham",
-      "abbreviation": "FUL"
-    },
-    "away_team": {
-      "team_id": "soccer-arsenal",
-      "name": "Arsenal",
-      "abbreviation": "ARS"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "Craven Cottage",
-      "city": "London",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-30T19:31:31Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "epl-20261230-bou-cry",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T19:30:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-crystal-palace",
-      "name": "Crystal Palace",
-      "abbreviation": "CRY"
-    },
-    "away_team": {
-      "team_id": "soccer-afc-bournemouth",
-      "name": "AFC Bournemouth",
-      "abbreviation": "BOU"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "Selhurst Park",
-      "city": "London",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-30T19:31:31Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "epl-20261230-bre-cov",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T19:30:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-coventry-city",
-      "name": "Coventry City",
-      "abbreviation": "COV"
-    },
-    "away_team": {
-      "team_id": "soccer-brentford",
-      "name": "Brentford",
-      "abbreviation": "BRE"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "Coventry Building Society Arena",
-      "city": "Coventry",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-30T19:31:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "epl-20261230-nfo-new",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T19:30:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-newcastle-united",
-      "name": "Newcastle United",
-      "abbreviation": "NEW"
-    },
-    "away_team": {
-      "team_id": "soccer-nottingham-forest",
-      "name": "Nottingham Forest",
-      "abbreviation": "NFO"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "St. James' Park",
-      "city": "Newcastle-upon-Tyne",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-30T19:31:01Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "epl-20261230-sun-man",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T19:30:00Z",
-    "status": "in_progress",
-    "status_detail": "This field is for premium subscribers only.",
-    "period": "This field is for premium subscribers only.",
-    "clock": "This field is for premium subscribers only.",
-    "home_team": {
-      "team_id": "soccer-manchester-united",
-      "name": "Manchester United",
-      "abbreviation": "MAN"
-    },
-    "away_team": {
-      "team_id": "soccer-sunderland",
-      "name": "Sunderland",
-      "abbreviation": "SUN"
-    },
-    "home_score": "This field is for premium subscribers only.",
-    "away_score": "This field is for premium subscribers only.",
-    "period_scores": "This field is for premium subscribers only.",
-    "penalty_scores": "This field is for premium subscribers only.",
-    "aggregate_scores": "This field is for premium subscribers only.",
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "Old Trafford",
-      "city": "Manchester",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-12-30T19:31:31Z",
-    "hits": "This field is for premium subscribers only.",
-    "errors": "This field is for premium subscribers only."
-  },
-  {
-    "game_id": "epl-20261230-che-ips",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T20:15:00Z",
+    "date": "2027-01-01",
+    "start_time": "2027-01-01T20:00:00Z",
     "status": "scheduled",
     "status_detail": null,
     "period": null,
     "clock": null,
     "home_team": {
-      "team_id": "soccer-ipswich-town",
-      "name": "Ipswich Town",
-      "abbreviation": "IPS"
+      "team_id": "soccer-leeds-united",
+      "name": "Leeds United",
+      "abbreviation": "LEE"
     },
     "away_team": {
-      "team_id": "soccer-chelsea",
-      "name": "Chelsea",
-      "abbreviation": "CHE"
+      "team_id": "soccer-everton",
+      "name": "Everton",
+      "abbreviation": "EVE"
     },
     "home_score": null,
     "away_score": null,
@@ -252,55 +32,13 @@
     "decided_in": null,
     "winner": null,
     "venue": {
-      "name": "Portman Road",
-      "city": "Ipswich",
+      "name": "Elland Road",
+      "city": "Leeds",
       "state": null,
       "country": "GB"
     },
     "neutral_site": false,
     "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
-  },
-  {
-    "game_id": "epl-20261230-liv-avl",
-    "league": "epl",
-    "sport": "soccer",
-    "season": 2026,
-    "season_label": "2026-27",
-    "season_type": "regular",
-    "round": null,
-    "leg": null,
-    "date": "2026-12-30",
-    "start_time": "2026-12-30T20:15:00Z",
-    "status": "scheduled",
-    "status_detail": null,
-    "period": null,
-    "clock": null,
-    "home_team": {
-      "team_id": "soccer-aston-villa",
-      "name": "Aston Villa",
-      "abbreviation": "AVL"
-    },
-    "away_team": {
-      "team_id": "soccer-liverpool",
-      "name": "Liverpool",
-      "abbreviation": "LIV"
-    },
-    "home_score": null,
-    "away_score": null,
-    "period_scores": null,
-    "penalty_scores": null,
-    "aggregate_scores": null,
-    "decided_in": null,
-    "winner": null,
-    "venue": {
-      "name": "Villa Park",
-      "city": "Birmingham",
-      "state": null,
-      "country": "GB"
-    },
-    "neutral_site": false,
-    "original_date": null,
-    "updated_at": "2026-10-27T23:14:11Z"
+    "updated_at": "2026-10-27T23:21:33Z"
   }
 ]
